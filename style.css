@@ -1,0 +1,294 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 350px;
+    background: #111827;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 25px;
+    text-align: center;
+}
+
+h1 {
+    color: #38bdf8;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #d1d5db;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#status {
+    margin-top: 20px;
+    color: #34d399;
+}
+.stats {
+    background: #1f2937;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid #374151;
+}
+
+.stats h2 {
+    font-size: 36px;
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.stats p {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-bottom: 0;
+}
+#resetBtn {
+    background: transparent;
+    color: #ef4444;
+    border: 1px solid #ef4444;
+    padding: 8px 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#resetBtn:hover {
+    background: #ef4444;
+    color: white;
+}
+.history {
+    background: #1f2937;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid #374151;
+}
+
+.history h2 {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+#downloadHistory {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+    text-align: left;
+}
+
+#downloadHistory li {
+    background: #111827;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #d1d5db;
+    overflow-wrap: anywhere;
+}
+
+#clearHistoryBtn {
+    background: transparent;
+    color: #ef4444;
+    border: 1px solid #ef4444;
+    margin-top: 15px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+#clearHistoryBtn:hover {
+    background: #ef4444;
+    color: white;
+}
+.categories {
+    background: #1f2937;
+    padding: 15px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #374151;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.categories h2 {
+    grid-column: span 2;
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.categories label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d1d5db;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.categories input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #38bdf8;
+    cursor: pointer;
+}
+
+#saveCategoriesBtn {
+    grid-column: span 2;
+    margin-top: 10px;
+    background: #2563eb;
+}
+
+#saveCategoriesBtn:hover {
+    background: #1d4ed8;
+}
+.custom-folders {
+    background: #1f2937;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 1px solid #374151;
+    text-align: left;
+}
+
+.custom-folders h2 {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.custom-folders label {
+    display: block;
+    color: #d1d5db;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.custom-folders input {
+    width: 100%;
+    padding: 10px;
+    background: #111827;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.custom-folders input:focus {
+    border-color: #38bdf8;
+}
+
+#saveFoldersBtn {
+    margin-top: 5px;
+}
+.date-settings {
+    background: #1f2937;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 1px solid #374151;
+}
+
+.date-settings h2 {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.date-settings label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #d1d5db;
+    text-align: left;
+}
+
+.date-settings input {
+    width: 16px;
+    height: 16px;
+    accent-color: #38bdf8;
+}
+
+#saveDateBtn {
+    margin-top: 15px;
+}
+.custom-rules {
+    background: #1f2937;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 12px;
+    border: 1px solid #374151;
+}
+
+.custom-rules h2 {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.custom-rules input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #111827;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    outline: none;
+}
+
+.custom-rules input:focus {
+    border-color: #38bdf8;
+}
+
+#rulesList {
+    list-style: none;
+    margin-top: 15px;
+}
+
+#rulesList li {
+    background: #111827;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+#rulesList button {
+    background: #dc2626;
+    padding: 6px;
+    margin-top: 8px;
+    font-size: 12px;
+}

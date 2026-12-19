@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Sorter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Download Sorter</h1>
+
+        <p>Organize your downloads automatically.</p>
+
+        <button id="toggleBtn">Turn Sorting OFF</button>
+<p id="toggleStatus">Automatic Sorting: ON</p>
+<div class="categories">
+    <h2>Sorting Categories</h2>
+
+    <label><input type="checkbox" value="Images" checked> Images</label>
+    <label><input type="checkbox" value="Documents" checked> Documents</label>
+    <label><input type="checkbox" value="Videos" checked> Videos</label>
+    <label><input type="checkbox" value="Music" checked> Music</label>
+    <label><input type="checkbox" value="Archives" checked> Archives</label>
+    <label><input type="checkbox" value="Code" checked> Code</label>
+    <label><input type="checkbox" value="Software" checked> Software</label>
+    <label><input type="checkbox" value="Fonts" checked> Fonts</label>
+    <label><input type="checkbox" value="Ebooks" checked> Ebooks</label>
+    <label><input type="checkbox" value="Backups" checked> Backups</label>
+    <label><input type="checkbox" value="Others" checked> Others</label>
+
+    <button id="saveCategoriesBtn">Save Preferences</button>
+</div>
+
+
+        <p id="status">Ready to organize!</p>
+   <div class="stats">
+    <h2 id="sortedCount">0</h2>
+    <p>Total Files Organized</p>
+    <button id="resetBtn">Reset Counter</button>
+</div>
+<div class="history">
+    <h2>Recent Downloads</h2>
+    <ul id="downloadHistory">
+        <li>No downloads yet</li>
+    </ul>
+    <button id="clearHistoryBtn">Clear History</button>
+</div>
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
+<div class="date-settings">
+    <h2>Date-wise Organization</h2>
+
+    <label>
+        <input type="checkbox" id="dateSorting">
+        Organize files by year and month
+    </label>
+
+    <button id="saveDateBtn">Save Date Settings</button>
+</div>
+<div class="custom-rules">
+    <h2>Custom Sorting Rules</h2>
+
+    <input type="text" id="ruleExtension"
+           placeholder="File extension (e.g. pdf)">
+
+    <input type="text" id="ruleFolder"
+           placeholder="Destination folder">
+
+    <button id="addRuleBtn">Add Rule</button>
+
+    <ul id="rulesList"></ul>
+</div>
+

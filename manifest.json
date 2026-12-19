@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "Download Sorter",
+  "version": "1.0",
+  "description": "Organize your downloads automatically.",
+  "permissions": ["downloads", "storage"],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
